@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AHS60 Workshop Games - Launcher</title>
+    <title>AHS60 Week 4 Workshop Games</title>
     <style>
         * {
             margin: 0;
@@ -57,11 +57,16 @@
             text-decoration: none;
             transition: all 0.3s ease;
             box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
         }
         
         .game-card:hover {
             transform: translateY(-10px);
             box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        .game-card.purple {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
         }
         
         .game-icon {
@@ -116,6 +121,10 @@
             h1 {
                 font-size: 2em;
             }
+            
+            .container {
+                padding: 30px;
+            }
         }
     </style>
 </head>
@@ -125,7 +134,7 @@
         <p class="subtitle">Week 4 - Interactive Learning Activities</p>
         
         <div class="games-grid">
-            <a href="prioritization_game.html" class="game-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="game-card purple" onclick="location.href='game1.html'">
                 <div class="game-icon">🎯</div>
                 <div class="game-title">Game 1: ABC Prioritization</div>
                 <div class="game-description">
@@ -135,9 +144,9 @@
                 <div class="game-stats">
                     📊 10 Scenarios | ⏱️ 15 minutes | 💯 Score Tracking
                 </div>
-            </a>
+            </div>
             
-            <a href="task_writing_game.html" class="game-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="game-card" onclick="location.href='game2.html'">
                 <div class="game-icon">🔍</div>
                 <div class="game-title">Game 2: Task Writing Detective</div>
                 <div class="game-description">
@@ -147,7 +156,7 @@
                 <div class="game-stats">
                     📝 8 Scenarios | ⏱️ 15 minutes | ✅ Detailed Feedback
                 </div>
-            </a>
+            </div>
         </div>
         
         <div class="info-box">
@@ -166,7 +175,7 @@
             <ul>
                 <li>Play each game at least twice - once to learn, once to test yourself</li>
                 <li>Read ALL the rationales carefully, even when you get it right</li>
-                <li>Take notes on patterns you notice (e.g., "transfers are always A when there's fall risk")</li>
+                <li>Take notes on patterns (e.g., "transfers are always A when there's fall risk")</li>
                 <li>Use the games before completing your Milestone 2 assessment</li>
                 <li>Share with classmates - learning together is more fun!</li>
             </ul>
