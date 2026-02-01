@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AHS60 Workshop Games - Launcher</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 50px;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+        
+        .games-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .game-card {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 15px;
+            padding: 40px 30px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .game-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+        
+        .game-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+        
+        .game-title {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .game-description {
+            font-size: 0.95em;
+            opacity: 0.95;
+            line-height: 1.5;
+        }
+        
+        .game-stats {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.3);
+            font-size: 0.9em;
+        }
+        
+        .info-box {
+            background: #f8f9fa;
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+            margin-top: 30px;
+        }
+        
+        .info-box h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .info-box ul {
+            margin-left: 20px;
+            color: #666;
+            line-height: 1.8;
+        }
+        
+        @media (max-width: 768px) {
+            .games-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 AHS60 Workshop Games</h1>
+        <p class="subtitle">Week 4 - Interactive Learning Activities</p>
+        
+        <div class="games-grid">
+            <a href="prioritization_game.html" class="game-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="game-icon">🎯</div>
+                <div class="game-title">Game 1: ABC Prioritization</div>
+                <div class="game-description">
+                    Drag care tasks into the correct category (A, B, or C). 
+                    Get instant feedback with detailed rationales.
+                </div>
+                <div class="game-stats">
+                    📊 10 Scenarios | ⏱️ 15 minutes | 💯 Score Tracking
+                </div>
+            </a>
+            
+            <a href="task_writing_game.html" class="game-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="game-icon">🔍</div>
+                <div class="game-title">Game 2: Task Writing Detective</div>
+                <div class="game-description">
+                    Identify what's missing from incomplete care tasks.
+                    See the complete, corrected version.
+                </div>
+                <div class="game-stats">
+                    📝 8 Scenarios | ⏱️ 15 minutes | ✅ Detailed Feedback
+                </div>
+            </a>
+        </div>
+        
+        <div class="info-box">
+            <h3>ℹ️ How to Use These Games:</h3>
+            <ul>
+                <li><strong>Click</strong> on either game card above to start playing</li>
+                <li><strong>Works</strong> on phones, tablets, and computers</li>
+                <li><strong>No installation</strong> needed - runs in your browser</li>
+                <li><strong>Play unlimited times</strong> - great for practice!</li>
+                <li><strong>Read the feedback</strong> - that's where the learning happens</li>
+            </ul>
+        </div>
+        
+        <div class="info-box" style="border-left-color: #28a745; margin-top: 20px;">
+            <h3>💡 Study Tips:</h3>
+            <ul>
+                <li>Play each game at least twice - once to learn, once to test yourself</li>
+                <li>Read ALL the rationales carefully, even when you get it right</li>
+                <li>Take notes on patterns you notice (e.g., "transfers are always A when there's fall risk")</li>
+                <li>Use the games before completing your Milestone 2 assessment</li>
+                <li>Share with classmates - learning together is more fun!</li>
+            </ul>
+        </div>
+        
+        <p style="margin-top: 30px; color: #999; font-size: 0.9em;">
+            📧 Questions? Contact your instructor | 📅 Week 4 Workshop Materials
+        </p>
+    </div>
+</body>
+</html>
